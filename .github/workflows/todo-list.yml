@@ -1,3 +1,4 @@
+
 name: Todo List - Build Android APK
 
 on:
@@ -51,6 +52,7 @@ jobs:
       - name: Prepare Android
         run: |
           cd "$PROJECT_DIR"
+          npm install @capacitor/android@^6.2.0
           if [ ! -d android ]; then
             npx cap add android
           fi
